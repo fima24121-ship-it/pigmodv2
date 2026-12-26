@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["III", "IRI"], "key": {"I": {"item": "minecraft:iron_ingot"}, "R": {"item": "minecraft:redstone_block"}}, "result": {"item": "robot_angel_pig:turbo_helmet"}}

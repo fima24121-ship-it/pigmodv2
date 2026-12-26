@@ -1,0 +1,7 @@
+{
+  "entity.robot_angel_pig.robot_pig": "Робо-свинья",
+  "item.robot_angel_pig.robot_pig_spawn_egg": "Яйцо призыва робо-свиньи",
+  "key.robot_angel_pig.flip": "Робо-свинья: сальто назад",
+  "category.robot_angel_pig": "Робо-свинья",
+  "item.robot_angel_pig.turbo_helmet": "Турбо-шлем для робо-свиньи"
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "robot_angel_pig",
+  "version": "${version}",
+  "name": "Robot Angel Pig",
+  "description": "A white fighter-pilot robot pig with mechanical wings, look-to-fly controls and loops.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.robotpig.RobotAngelPig"],
+    "client": ["dev.robotpig.client.RobotAngelPigClient"]
+  },
+  "mixins": ["robot_angel_pig.mixins.json"],
+  "depends": { "fabricloader": ">=0.14.0", "fabric": "*", "minecraft": "1.18.2", "java": ">=17" }
+}
